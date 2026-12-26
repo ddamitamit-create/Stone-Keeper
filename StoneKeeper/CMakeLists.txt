@@ -8,6 +8,8 @@ add_library(StoneKeeper SHARED
         Events/Event.h
         Events/KeyEvent.h
         Events/MouseEvent.h
+        ../MyLibs/pch/skpch.cpp
+        ../MyLibs/pch/skpch.h
 )
 
 target_include_directories(StoneKeeper PUBLIC
