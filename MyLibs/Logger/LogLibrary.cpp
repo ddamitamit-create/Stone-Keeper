@@ -1,8 +1,6 @@
+#include <skpch.h>
 #include "LogLibrary.h"
-#include <iostream>
-#include <mutex>
-#include <chrono>
-#include <fstream>
+
 
 namespace {
     constexpr std::string_view RESET = "\033[0m";

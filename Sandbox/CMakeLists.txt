@@ -3,3 +3,6 @@ add_executable(Sandbox
 )
 
 target_link_libraries(Sandbox PRIVATE StoneKeeper)
+target_precompile_headers(Sandbox PRIVATE
+        $<$<COMPILE_LANGUAGE:CXX>:${CMAKE_SOURCE_DIR}/MyLibs/pch/skpch.h>
+)

@@ -1,9 +1,4 @@
 #pragma once
-#include <format>
-#include <string>
-#include <vector>
-#include <memory>
-#include <string_view>
 
 enum class LogLevel {Trace, Debug, Info, Warning, Error, Fatal}; //the severity of the message
 
